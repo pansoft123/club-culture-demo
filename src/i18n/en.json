@@ -1,0 +1,7 @@
+{
+  "messages": {
+    "gradesMessage.contactAdministrator": "Contact Your Administrator",
+    "gradesMessage.termsDataError": "User terms are not available",
+    "gradesMessage.studentDetailsError": "User data is not available"
+  }
+}
